@@ -10,7 +10,7 @@ public class MysqlConexion {
 		Connection cn = null;
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver").getConstructor().newInstance();
-			String url = "jdbc:mysql://localhost:3307/dbCibertecCursos?userSSL=false&useTimezone=true&serverTimeZone=UTC";
+			String url = "jdbc:mysql://localhost:3307/dbExamenT2?userSSL=false&useTimezone=true&serverTimeZone=UTC";
 			String usr = "root";
 			String pws = "";
 			cn = DriverManager.getConnection(url, usr, pws);

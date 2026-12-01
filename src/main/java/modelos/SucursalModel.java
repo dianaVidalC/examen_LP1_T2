@@ -78,7 +78,7 @@ public class SucursalModel implements SucursalInterface {
 			e.printStackTrace();
 		} finally {
 			try {
-				if(rs != null) psm.close();
+				if(rs != null) rs.close();
 				if(psm != null) psm.close();
 				if(cn != null) cn.close();
 			} catch (Exception ex) {
